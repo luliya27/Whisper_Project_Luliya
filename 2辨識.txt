@@ -1,0 +1,16 @@
+第二階段：第一次成功辨識
+
+這一步只有一個目標：
+
+成功把語音變文字。
+
+例如
+
+hello.wav
+
+執行後
+
+Hello everyone.
+Welcome to today's meeting.
+
+只要成功輸出文字就成功了。

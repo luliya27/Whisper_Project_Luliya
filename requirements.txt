@@ -1,0 +1,13 @@
+--index-url https://download.pytorch.org/whl/cpu
+--extra-index-url https://pypi.org/simple
+
+faster-whisper
+jupyter
+ipykernel
+matplotlib
+numpy
+pandas
+torch
+torchaudio
+torchvision
+tqdm
